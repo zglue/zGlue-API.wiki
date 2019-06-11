@@ -1,6 +1,6 @@
 Welcome to the zGlue-API wiki!
 
-Readme
+[Readme](https://github.com/zglue/zGlue-API/wiki/Readme)
 
 zGlue API Documentation
 
